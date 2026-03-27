@@ -1,0 +1,39 @@
+model_version: "wan2.2"
+generator_ckpt: checkpoints/wan2_2_framewise/ar_diffusion.pt
+generator_grad:
+  model: true
+denoising_step_list:
+- 1000
+- 750
+- 500
+- 250
+warp_denoising_step: true
+generator_task: causal_video
+generator_fsdp_wrap_strategy: size
+text_encoder_fsdp_wrap_strategy: size
+mixed_precision: true
+seed: 0
+wandb_host: https://api.wandb.ai
+wandb_key: "{your key}"
+wandb_entity: "{your entity}"
+wandb_project: "{your project}"
+wandb_name: ode_wan2_2
+sharding_strategy: hybrid_full
+lr: 2.0e-06
+beta1: 0.9
+beta2: 0.999
+data_path: dataset/ODE6KCausal_wan2_2_framewise
+batch_size: 1
+log_iters: 1000
+trainer: ode
+gradient_checkpointing: true
+num_frame_per_block: 1
+image_or_video_shape:
+- 1
+- 31
+- 48
+- 22
+- 40
+model_kwargs:
+  model_name: /cephfs/shared/models/models--Wan-AI--Wan2.2-TI2V-5B
+  timestep_shift: 5.0

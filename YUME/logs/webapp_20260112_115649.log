@@ -1,0 +1,44 @@
+2026-01-12 11:56:49 [INFO] webapp - ==== Runtime Env ====
+2026-01-12 11:56:49 [INFO] webapp - Python: 3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]
+2026-01-12 11:56:49 [INFO] webapp - OS: Linux #161-Ubuntu SMP Fri Feb 3 14:49:04 UTC 2023
+2026-01-12 11:56:49 [INFO] webapp - torch: 2.5.0+cu121 (cuda=True) | transformers: 4.46.1 | diffusers: 0.32.0
+2026-01-12 11:56:49 [INFO] webapp - Device: NVIDIA A100-SXM4-80GB
+2026-01-12 11:56:49 [INFO] webapp - Log file: /root/YUME/logs/webapp_20260112_115649.log
+2026-01-12 11:56:49 [INFO] webapp - [LAUNCH] 即将启动：http://127.0.0.1:7666
+2026-01-12 11:56:49 [INFO] webapp - [LAUNCH] Log file: /root/YUME/logs/webapp_20260112_115649.log
+2026-01-12 11:56:58 [INFO] webapp - [load_wan] start (BF16, DEVICE_ID=0)
+2026-01-12 11:56:58 [INFO] webapp - [device] checking CUDA…
+2026-01-12 11:56:58 [INFO] webapp - [device] using cuda:0 - NVIDIA A100-SXM4-80GB
+2026-01-12 11:59:45 [INFO] webapp - [load_wan] OK in 166.92s
+2026-01-12 11:59:45 [INFO] webapp - [load_caption_model] start (BF16)
+2026-01-12 11:59:47 [INFO] webapp - [load_caption_model] OK in 1.71s
+2026-01-12 12:08:55 [ERROR] webapp - [api_generate_long] failed: index 0 is out of bounds for dimension 2 with size 0
+Traceback (most recent call last):
+  File "/root/YUME/webapp_single_gpu_v2.py", line 1540, in api_generate_long
+    out_path, final_prompt = long_generate(g)
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/root/YUME/webapp_single_gpu_v2.py", line 876, in long_generate
+    noise_pred = transformer(latent_model_input, t=tvec,latent_frame_zero = latent_frame_zero, **arg_c)[0]
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/YUME/wan23/modules/model.py", line 602, in forward
+    u_1 = self.patch_embedding(u1[:,:,0].unsqueeze(2))
+IndexError: index 0 is out of bounds for dimension 2 with size 0
+2026-01-12 12:19:46 [ERROR] webapp - [api_generate_long] failed: index 0 is out of bounds for dimension 2 with size 0
+Traceback (most recent call last):
+  File "/root/YUME/webapp_single_gpu_v2.py", line 1540, in api_generate_long
+    out_path, final_prompt = long_generate(g)
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/root/YUME/webapp_single_gpu_v2.py", line 876, in long_generate
+    noise_pred = transformer(latent_model_input, t=tvec,latent_frame_zero = latent_frame_zero, **arg_c)[0]
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/YUME/wan23/modules/model.py", line 602, in forward
+    u_1 = self.patch_embedding(u1[:,:,0].unsqueeze(2))
+IndexError: index 0 is out of bounds for dimension 2 with size 0

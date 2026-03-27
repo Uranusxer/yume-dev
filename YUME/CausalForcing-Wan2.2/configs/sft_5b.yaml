@@ -1,0 +1,56 @@
+# Stage 0: Full-parameter SFT with per-frame action conditioning
+# Wan2.2 TI2V-5B, 121 frames (31 latent), 704x1280 (720P)
+trainer: sft
+model_version: "wan2.2"
+
+# Model
+model_kwargs:
+  model_name: "/cephfs/shared/models/models--Wan-AI--Wan2.2-TI2V-5B"
+  timestep_shift: 5.0
+
+# Data
+data_manifest: "data/sft_manifest.json"
+action_embeddings_path: "data/action_embeddings.pt"
+load_raw_video: false
+
+# Video shape: 121 pixel frames -> 31 latent frames (VAE temporal stride 4)
+# 704 / 16 = 44, 1280 / 16 = 80 (VAE spatial stride 16)
+image_or_video_shape: [1, 31, 48, 44, 80]
+num_frames: 31
+
+# Training
+lr: 2e-5
+batch_size: 1
+mixed_precision: true
+gradient_checkpointing: true
+num_train_timestep: 1000
+max_grad_norm: 10.0
+max_steps: 50000
+
+# FSDP
+sharding_strategy: "hybrid_full"
+generator_fsdp_wrap_strategy: "size"
+text_encoder_fsdp_wrap_strategy: "size"
+
+# Optimizer
+beta1: 0.9
+beta2: 0.999
+weight_decay: 0.01
+
+# EMA
+ema_weight: 0.999
+ema_start_step: 1000
+
+# Logging & saving
+log_iters: 500
+gc_interval: 50
+seed: 42
+num_workers: 4
+
+# Wandb (disabled by default, enable with --wandb flags)
+wandb_entity: ""
+wandb_project: "sft-action"
+wandb_host: ""
+wandb_key: ""
+wandb_save_dir: ""
+negative_prompt: ""

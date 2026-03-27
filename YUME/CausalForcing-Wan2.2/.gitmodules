@@ -1,0 +1,3 @@
+[submodule "Wan2.2"]
+	path = Wan2.2
+	url = git@github.com:Wan-Video/Wan2.2.git

@@ -1,0 +1,45 @@
+cd /root/YUME && tmux new -s dataproc       
+                                                                                             
+  进入 tmux 后运行：                                                                       
+                                                                                             
+cd /root/YUME && \
+python scripts/data_process/prepare_sekai_for_yume.py \
+    --zip_path /cephfs/huangyu/data/datasets--Lixsp11--Sekai-Project/sekai-game-drone.zip \
+    --output_dir /cephfs/huangyu/data/mp4_frame \
+    --full_mp4_dir /cephfs/huangyu/data/Sekai \
+    --num_workers 16 && \
+python scripts/data_process/prepare_sekai_for_yume.py \
+    --zip_part_aa
+/cephfs/huangyu/data/datasets--Lixsp11--Sekai-Project/sekai-game-walking.zip.part_aa \
+    --zip_part_ab
+/cephfs/huangyu/data/datasets--Lixsp11--Sekai-Project/sekai-game-walking.zip.part_ab \
+    --output_dir /cephfs/huangyu/data/mp4_frame \
+    --full_mp4_dir /cephfs/huangyu/data/Sekai \
+    --num_workers 16
+
+  - 断开 SSH：Ctrl+B 然后 D
+  - 重连后恢复：tmux attach -t dataproc
+
+
+(yume) root@huangyu0-0:~/YUME# python scripts/data_process/prepare_sekai_for_yume.py \                                    
+    --zip_path /cephfs/huangyu/data/datasets--Lixsp11--Sekai-Project/sekai-game-drone.zip \
+    --output_dir /cephfs/huangyu/data/mp4_frame \                                          
+    --full_mp4_dir /cephfs/huangyu/data/Sekai \
+    --num_workers 16 && \
+python scripts/data_process/prepare_sekai_for_yume.py \
+    --zip_part_aa
+/cephfs/huangyu/data/datasets--Lixsp11--Sekai-Project/sekai-game-walking.zip.part_aa \
+    --zip_part_ab
+/cephfs/huangyu/data/datasets--Lixsp11--Sekai-Project/sekai-game-walking.zip.part_ab \
+    --output_dir /cephfs/huangyu/data/mp4_frame \
+    --full_mp4_dir /cephfs/huangyu/data/Sekai \
+    --num_workers 16
+usage: prepare_sekai_for_yume.py [-h] [--zip_path ZIP_PATH] [--zip_part_aa ZIP_PART_AA]
+                                 [--zip_part_ab ZIP_PART_AB] --output_dir OUTPUT_DIR
+                                 [--full_mp4_dir FULL_MP4_DIR] [--temp_dir TEMP_DIR]
+                                 [--num_workers NUM_WORKERS] [--keep_temp]
+prepare_sekai_for_yume.py: error: the following arguments are required: --output_dir
+-bash: --zip_path: command not found
+-bash: --full_mp4_dir: command not found
+-bash: /cephfs/huangyu/data/datasets--Lixsp11--Sekai-Project/sekai-game-walking.zip.part_aa: Permission denied
+-bash: /cephfs/huangyu/data/datasets--Li

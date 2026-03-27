@@ -1,0 +1,1963 @@
+W0308 21:32:24.516000 3310 site-packages/torch/distributed/run.py:793] 
+W0308 21:32:24.516000 3310 site-packages/torch/distributed/run.py:793] *****************************************
+W0308 21:32:24.516000 3310 site-packages/torch/distributed/run.py:793] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0308 21:32:24.516000 3310 site-packages/torch/distributed/run.py:793] *****************************************
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+--> applying fdsp activation checkpointing...
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownRight/
+Use 15 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Still/
+Use 53 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownRight/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Right/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Right/
+Use 16 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpLeft/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Left/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownRight/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Up/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Left/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Down/
+Use 13 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownLeft/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpRight/
+Use 27 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Left/
+Use 17 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_DownLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpRight/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Still/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Still/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Down/
+Use 75 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Right/
+Use 2032 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Still/
+--> applying fdsp activation checkpointing...
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownRight/
+Use 15 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Still/
+Use 53 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownRight/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Right/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Right/
+Use 16 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpLeft/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Left/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownRight/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Up/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Left/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Down/
+Use 13 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownLeft/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpRight/
+Use 27 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Left/
+Use 17 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_DownLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpRight/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Still/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Still/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Down/
+Use 75 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Right/
+Use 2032 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Still/
+--> applying fdsp activation checkpointing...
+  Total training parameters = 5364.036848 M
+--> Initializing FSDP with sharding strategy: full
+--> applying fdsp activation checkpointing...
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownRight/
+Use 15 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Still/
+Use 53 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownRight/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Right/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Right/
+Use 16 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpLeft/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Left/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownRight/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Up/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Left/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Down/
+Use 13 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownLeft/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpRight/
+Use 27 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Left/
+Use 17 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_DownLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpRight/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Still/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Still/
+--> applying fdsp activation checkpointing...
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Down/
+Use 75 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Right/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownRight/
+Use 15 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Still/
+Use 53 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownRight/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Right/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Right/
+Use 16 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpLeft/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Left/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownRight/
+Use 2032 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Still/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Up/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Left/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Down/
+Use 13 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownLeft/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpRight/
+Use 27 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Left/
+Use 17 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_DownLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpRight/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Still/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Still/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Down/
+Use 75 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Right/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownRight/
+Use 15 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Still/
+Use 53 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownRight/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Right/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Right/
+Use 16 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpLeft/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Left/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownRight/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Up/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Left/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Down/
+Use 13 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownLeft/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpRight/
+Use 27 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Left/
+Use 17 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_DownLeft/
+Use 2032 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpRight/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Still/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Still/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Down/
+Use 75 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Right/
+--> applying fdsp activation checkpointing...
+Use 2032 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Still/
+--> model loaded
+--> applying fdsp activation checkpointing...
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownRight/
+Use 15 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Still/
+Use 53 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownRight/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Right/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Right/
+Use 16 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpLeft/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Left/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownRight/
+optimizer: Adam8bit (
+Parameter Group 0
+    betas: (0.9, 0.999)
+    eps: 1e-08
+    lr: 3e-05
+    weight_decay: 0.001
+)
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Up/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Left/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Right/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Down/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownRight/
+Use 13 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownLeft/
+Use 15 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpRight/
+Use 53 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Left/
+Use 27 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Left/
+Use 17 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_DownLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownRight/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Right/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpRight/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Right/
+Use 16 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpLeft/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Still/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Left/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownRight/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Still/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Still/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Up/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Left/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Down/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Down/
+Use 75 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Right/
+Use 13 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownLeft/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpRight/
+Use 27 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Left/
+Use 17 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_DownLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpRight/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Still/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Still/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Down/
+Use 75 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Right/
+Use 2032 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Still/
+Use 2032 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Still/
+--> applying fdsp activation checkpointing...
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownRight/
+Use 15 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Still/
+Use 53 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_DownLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownRight/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Right/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Right/
+Use 16 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpLeft/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_UpLeft/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Left/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownRight/
+Use 4 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_Up/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Left/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Down/
+Use 13 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_DownLeft/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpRight/
+Use 27 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Left/
+Use 17 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_DownLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Still/
+Use 22 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_UpRight/
+Use 21 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Still/
+Use 9 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_Still/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Down/
+Use 75 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Right/
+Use 2032 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Left/Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Left/
+
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Left/Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Left/Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Left/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Left/
+
+
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Left/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Left/Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Left/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Left/
+
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Left/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Left/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Left/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Left/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Left/
+Use 20 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpLeft/
+Use 20 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpLeft/
+Use 20 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpLeft/
+Use 20 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpLeft/
+Use 20 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpLeft/
+Use 20 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpLeft/
+Use 20 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpLeft/
+Use 20 in /cephfs/huangyu/data/mp4_frame/Keys_W_D_Mouse_UpLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpLeft/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_UpLeft/
+Use 71 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Still/
+Use 71 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Still/
+Use 71 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Still/
+Use 71 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Still/
+Use 71 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Still/
+Use 71 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Still/
+Use 71 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Still/
+Use 71 in /cephfs/huangyu/data/mp4_frame/Keys_None_Mouse_Still/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_DownRight/Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_DownRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_DownRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_DownRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_DownRight/
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_DownRight/Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_DownRight/
+
+
+Use 1 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_DownRight/
+Use 3 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_DownRight/Use 3 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_DownRight/
+
+Use 3 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_DownRight/Use 3 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_DownRight/
+
+Use 3 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_DownRight/Use 3 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_DownRight/
+Use 3 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_DownRight/
+
+Use 3 in /cephfs/huangyu/data/mp4_frame/Keys_S_Mouse_DownRight/
+Use 26 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_DownRight/
+Use 26 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_DownRight/
+Use 26 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_DownRight/
+Use 26 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_DownRight/
+Use 26 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_DownRight/
+Use 26 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_DownRight/
+Use 26 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_DownRight/
+Use 26 in /cephfs/huangyu/data/mp4_frame/Keys_W_A_Mouse_DownRight/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Still/Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Still/Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Still/
+
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Still/
+
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_S_A_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Still/
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Still/Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Still/
+
+Use 2 in /cephfs/huangyu/data/mp4_frame/Keys_D_Mouse_Still/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Right/Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Right/
+
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Right/
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Right/Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Right/
+
+Use 6 in /cephfs/huangyu/data/mp4_frame/Keys_A_Mouse_Right/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Up/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Up/Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Up/
+
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Up/Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Up/
+
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Up/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Up/
+Use 5 in /cephfs/huangyu/data/mp4_frame/Keys_W_Mouse_Up/
+Use 11 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownLeft/
+Use 11 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownLeft/
+Use 11 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownLeft/
+Use 11 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownLeft/
+Use 11 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownLeft/
+Use 11 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownLeft/
+Use 11 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownLeft/
+Use 11 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_DownLeft/
+Use 12 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Left/Use 12 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Left/
+
+Use 12 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Left/
+Use 12 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Left/
+Use 12 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Left/
+Use 12 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Left/
+Use 12 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Left/
+Use 12 in /cephfs/huangyu/data/mp4_frame/Keys_S_D_Mouse_Left/
+We have 2550 videosWe have 2550 videosWe have 2550 videos
+We have 2550 videos
+We have 2550 videos
+We have 2550 videos
+We have 2550 videos
+
+
+We have 2550 videos
+***** Running training *****
+  Num examples = 2550
+  Dataloader size = 319
+  Num Epochs = 157
+  Resume training from step 0
+  Instantaneous batch size per device = 1
+  Total train batch size (w. data & sequence parallel, accumulation) = 40.0
+  Gradient Accumulation steps = 5
+  Total optimization steps = 10000
+  Total training parameters per FSDP shard = 0.670504606 B
+  Master weight dtype: torch.float32
+[rank6]:[W308 21:36:22.178209440 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 6]  using GPU 6 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank7]:[W308 21:36:22.178544874 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 7]  using GPU 7 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank5]:[W308 21:36:22.178738079 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 5]  using GPU 5 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank2]:[W308 21:36:22.178804014 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 2]  using GPU 2 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank1]:[W308 21:36:22.179438033 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 1]  using GPU 1 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank4]:[W308 21:36:22.179569322 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 4]  using GPU 4 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+Steps:   0%|          | 0/10000 [00:00<?, ?it/s][rank3]:[W308 21:36:22.180103793 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 3]  using GPU 3 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank0]:[W308 21:36:22.180104955 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+/root/YUME/wan23/modules/vae2_2.py:1049: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+/root/YUME/wan23/modules/vae2_2.py:1049: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+/root/YUME/wan23/modules/vae2_2.py:1049: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+/root/YUME/wan23/modules/vae2_2.py:1049: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+/root/YUME/wan23/modules/vae2_2.py:1049: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+/root/YUME/wan23/modules/vae2_2.py:1049: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+/root/YUME/wan23/modules/vae2_2.py:1049: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+/root/YUME/wan23/modules/vae2_2.py:1049: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with amp.autocast(dtype=self.dtype):
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+__getitem__[Error] list index out of range  reroll: 719
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Steps:   0%|          | 0/10000 [03:57<?, ?it/s, loss=1.0590, step_time=213.17s, grad_norm=0.793]Steps:   0%|          | 1/10000 [03:57<658:44:09, 237.17s/it, loss=1.0590, step_time=213.17s, grad_norm=0.793]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+3702546 1      8 888888 8      0.377919137477874760.37791913747787476 0.377919137477874760.377919137477874760.377919137477874760.377919137477874760.37791913747787476   0.37791913747787476    avg_lossavg_lossavg_loss avg_lossavg_lossavg_lossavg_loss
+
+
+avg_loss
+
+
+
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+4257306   1    888 8888   8    0.31079930067062380.31079930067062380.3107993006706238 0.31079930067062380.31079930067062380.31079930067062380.3107993006706238    0.3107993006706238   avg_lossavg_lossavg_lossavg_loss avg_lossavg_lossavg_loss
+
+
+
+avg_loss
+
+
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2603475    1   8888 888    8   0.259883195161819460.259883195161819460.259883195161819460.25988319516181946 0.259883195161819460.259883195161819460.25988319516181946     0.25988319516181946  avg_lossavg_lossavg_lossavg_lossavg_loss avg_lossavg_loss
+
+
+
+
+avg_loss
+
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.376877478248022 at 100 meters per second.Angular change rate (turn speed):3.0376881311614166.View rotation speed:0.8493805743941801.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person stands still (·).Camera remains still (·).Actual distance moved:0 at 100 meters per second.Angular change rate (turn speed):0.View rotation speed:0.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:12.85934042979296 at 100 meters per second.Angular change rate (turn speed):0.5637318848229191.View rotation speed:0.07344841886682449.',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:4.672051694688677 at 100 meters per second.Angular change rate (turn speed):1.186274492567006.View rotation speed:0.6319323900007026.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:4.723680307937965 at 100 meters per second.Angular change rate (turn speed):1.9994575809042778.View rotation speed:1.0222251725830607.',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:10.093586415556784 at 100 meters per second.Angular change rate (turn speed):0.0030976466873115422.View rotation speed:0.0018070691890956874.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera turns right (→).',)
+22 step--------------------------------------------------------------- 
+step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+5234670      1 888888 8      8 0.26391941308975220.26391941308975220.26391941308975220.26391941308975220.2639194130897522 0.26391941308975220.2639194130897522      0.2639194130897522 avg_lossavg_lossavg_lossavg_lossavg_lossavg_loss avg_loss
+
+
+
+
+
+avg_loss
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+2 step---------------------------------------------------------------
+425706  1    88 8888  8    0.23174051940441132 0.231740519404411320.231740519404411320.231740519404411320.231740519404411320.23174051940441132  0.23174051940441132    avg_lossavg_loss avg_lossavg_lossavg_lossavg_loss
+
+avg_loss
+
+
+
+
+3 8 0.23174051940441132 avg_loss
+Steps:   0%|          | 1/10000 [10:18<658:44:09, 237.17s/it, loss=1.4443, step_time=381.45s, grad_norm=0.391]Steps:   0%|          | 2/10000 [10:18<894:59:16, 322.26s/it, loss=1.4443, step_time=381.45s, grad_norm=0.391]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Steps:   0%|          | 2/10000 [14:44<894:59:16, 322.26s/it, loss=1.1127, step_time=264.94s, grad_norm=1.85] Steps:   0%|          | 3/10000 [14:44<822:25:45, 296.16s/it, loss=1.1127, step_time=264.94s, grad_norm=1.85]w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera tilts down and turns right (↓→).Actual distance moved:11.552521999316077 at 100 meters per second.Angular change rate (turn speed):0.9764342188757625.View rotation speed:0.34479017195004663.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.9088476176314504 at 100 meters per second.Angular change rate (turn speed):0.1838269997024764.View rotation speed:0.03110727723853447.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and right (W+D).Camera turns left (←).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.354949083380888 at 100 meters per second.Angular change rate (turn speed):2.763988705483297.View rotation speed:0.4020024515004699.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:11.298151229186814 at 100 meters per second.Angular change rate (turn speed):0.13022527729031666.View rotation speed:0.31066457381072643.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person stands still (·).Camera remains still (·).',)
+
+
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+2576430   1    888 8888   8    0.25052437186241150.2505243718624115 0.25052437186241150.25052437186241150.25052437186241150.2505243718624115 0.2505243718624115  0.2505243718624115   avg_loss avg_lossavg_loss avg_lossavg_lossavg_loss
+avg_loss
+
+avg_loss
+
+
+
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+436205      88718888        0.21530440449714660.21530440449714660.2153044044971466880.21530440449714660.21530440449714660.2153044044971466        avg_lossavg_lossavg_lossavg_loss0.21530440449714660.2153044044971466avg_lossavg_loss
+
+
+
+  
+
+avg_lossavg_loss
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:3.854433564279584 at 100 meters per second.Angular change rate (turn speed):0.5567938980241558.View rotation speed:0.42812379376685783.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and left (W+A).Camera tilts up and turns right (↑→).Actual distance moved:13.339101662828954 at 100 meters per second.Angular change rate (turn speed):0.5559083652636507.View rotation speed:0.6461141495077084.',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.7270765188561743 at 100 meters per second.Angular change rate (turn speed):3.156616057176225.View rotation speed:1.5318892172629188.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:12.271255572363495 at 100 meters per second.Angular change rate (turn speed):0.9729315327585623.View rotation speed:0.3966157030944848.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.0780655839990576 at 100 meters per second.Angular change rate (turn speed):0.8277616998255547.View rotation speed:0.17110170220688237.',)
+
+
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+3425706       81888888  0.2310817539691925      8 0.23108175396919250.23108175396919250.23108175396919250.23108175396919250.23108175396919250.2310817539691925 avg_loss      
+0.2310817539691925avg_lossavg_lossavg_lossavg_lossavg_lossavg_loss 
+
+
+
+
+
+avg_loss
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+5632407   1    888 8888   8    0.247003644704818730.247003644704818730.24700364470481873 0.247003644704818730.247003644704818730.24700364470481873 0.24700364470481873   0.24700364470481873  avg_loss avg_lossavg_lossavg_loss avg_lossavg_loss
+avg_loss
+
+
+avg_loss
+
+
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.4718254820445726 at 100 meters per second.Angular change rate (turn speed):0.7130669835547812.View rotation speed:0.14318348921240798.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.7696966414338928 at 100 meters per second.Angular change rate (turn speed):0.35141058627569643.View rotation speed:0.22658656519095186.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:11.138678292680357 at 100 meters per second.Angular change rate (turn speed):0.37783416554336463.View rotation speed:0.2902517967446829.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:10.508339149078653 at 100 meters per second.Angular change rate (turn speed):0.4427042599586863.View rotation speed:0.0.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:19.50859044444376 at 100 meters per second.Angular change rate (turn speed):0.04823294432388218.View rotation speed:0.13903109594993798.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves backward (S).Camera tilts up (↑).',)
+
+
+
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+4 step---------------------------------------------------------------
+203657 4    1 8 8888 8 8    8  0.243831917643547060.243831917643547060.243831917643547060.243831917643547060.24383191764354706 0.24383191764354706 0.24383191764354706     0.24383191764354706avg_loss avg_lossavg_lossavg_lossavg_lossavg_loss 
+avg_loss
+
+
+
+
+avg_loss
+
+Steps:   0%|          | 3/10000 [20:15<822:25:45, 296.16s/it, loss=1.1877, step_time=330.78s, grad_norm=0.191]Steps:   0%|          | 4/10000 [20:15<860:43:55, 309.99s/it, loss=1.1877, step_time=330.78s, grad_norm=0.191]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+__getitem__[Error] list index out of range  reroll: 1530
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Steps:   0%|          | 4/10000 [24:33<860:43:55, 309.99s/it, loss=1.0998, step_time=257.99s, grad_norm=0.869]Steps:   0%|          | 5/10000 [24:33<808:46:04, 291.30s/it, loss=1.0998, step_time=257.99s, grad_norm=0.869]w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.3189500449633886 at 100 meters per second.Angular change rate (turn speed):0.8144912815847168.View rotation speed:0.5756235819557717.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person stands still (·).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.445425003537123 at 100 meters per second.Angular change rate (turn speed):0.6741430838655684.View rotation speed:0.2903305556209069.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:0 at 100 meters per second.Angular change rate (turn speed):0.View rotation speed:0.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person stands still (·).Camera remains still (·).Actual distance moved:0 at 100 meters per second.Angular change rate (turn speed):0.View rotation speed:0.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.64581931988184 at 100 meters per second.Angular change rate (turn speed):1.509561101299285.View rotation speed:1.795851621127685e-06.',)
+
+
+
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+3402657   1    888 8888   8    0.247515648603439330.24751564860343933 0.247515648603439330.247515648603439330.247515648603439330.24751564860343933 0.24751564860343933  0.24751564860343933   avg_loss avg_lossavg_loss avg_lossavg_lossavg_loss
+avg_loss
+
+avg_loss
+
+
+
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+01456     7828 3888   8    80.21758249402046204 0.2175824940204620480.217582494020462040.21758249402046204 0.21758249402046204   0.21758249402046204   avg_loss0.21758249402046204avg_loss 0.21758249402046204avg_lossavg_lossavg_loss
+ 
+avg_loss 
+
+
+avg_loss
+avg_loss
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.150277318366339 at 100 meters per second.Angular change rate (turn speed):0.4318065805420946.View rotation speed:0.20016039645123887.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and right (W+D).Camera turns left (←).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.8833819023779785 at 100 meters per second.Angular change rate (turn speed):0.7549510509919648.View rotation speed:0.29999567249831754.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.18999234305715 at 100 meters per second.Angular change rate (turn speed):2.010121860521699.View rotation speed:0.653224252031941.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:4.413847404347063 at 100 meters per second.Angular change rate (turn speed):2.1150606815839157.View rotation speed:1.2397304171200538.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera turns left (←).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.9031446279608215 at 100 meters per second.Angular change rate (turn speed):0.4200441791388019.View rotation speed:0.18202575077178382.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera turns right (→).Actual distance moved:7.550950545798854 at 100 meters per second.Angular change rate (turn speed):3.592059285785212.View rotation speed:0.3878977451404938.',)
+
+
+
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+453607   1   888 888   8   0.251781284809112550.251781284809112550.25178128480911255 0.251781284809112550.25178128480911255 0.25178128480911255   0.25178128480911255 avg_loss avg_lossavg_lossavg_loss avg_loss
+avg_loss
+
+
+avg_loss
+
+
+2 8 0.25178128480911255 avg_loss
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves left (A).Camera turns right (→).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:3.8430618633208646 at 100 meters per second.Angular change rate (turn speed):2.3746674922149853.View rotation speed:0.7591787384466854.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person stands still (·).Camera remains still (·).Actual distance moved:0.04748013689877681 at 100 meters per second.Angular change rate (turn speed):20.44009387558717.View rotation speed:0.0.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:10.30947219180405 at 100 meters per second.Angular change rate (turn speed):1.5119730840172576.View rotation speed:0.13869627475329077.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:4.861292926699904 at 100 meters per second.Angular change rate (turn speed):1.5829661902096903.View rotation speed:0.4679562074029958.',)
+
+
+66  step---------------------------------------------------------------step---------------------------------------------------------------
+
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+0724653     1  88888 88     8  0.25727945566177370.25727945566177370.25727945566177370.2572794556617737 0.2572794556617737 0.2572794556617737  0.2572794556617737  avg_loss0.2572794556617737 avg_lossavg_loss avg_lossavg_loss
+ avg_loss
+
+avg_loss
+
+avg_loss
+
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:10.06325920578566 at 100 meters per second.Angular change rate (turn speed):0.08622154039670063.View rotation speed:0.1358710571521123.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:10.093621377773347 at 100 meters per second.Angular change rate (turn speed):0.5711696485054848.View rotation speed:0.028472582297654925.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera turns right (→).Actual distance moved:10.936159524918724 at 100 meters per second.Angular change rate (turn speed):0.450695165423326.View rotation speed:0.36005631076288896.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:5.217973774799919 at 100 meters per second.Angular change rate (turn speed):0.13566272525769962.View rotation speed:0.3612434128494873.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person stands still (·).Camera remains still (·).Actual distance moved:0.3703256361181489 at 100 meters per second.Angular change rate (turn speed):25.20061811695105.View rotation speed:0.0.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:5.5784953308955725 at 100 meters per second.Angular change rate (turn speed):0.43545125068170176.View rotation speed:0.0736549287806536.',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+6 step---------------------------------------------------------------6
+ step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+6 step---------------------------------------------------------------
+3506427       18888888        80.222402796149253850.222402796149253850.222402796149253850.222402796149253850.222402796149253850.22240279614925385 0.22240279614925385       0.22240279614925385avg_lossavg_lossavg_lossavg_lossavg_lossavg_lossavg_loss 
+
+
+
+
+
+
+avg_loss
+Steps:   0%|          | 5/10000 [30:59<808:46:04, 291.30s/it, loss=1.1966, step_time=385.56s, grad_norm=0.217]Steps:   0%|          | 6/10000 [30:59<898:02:57, 323.49s/it, loss=1.1966, step_time=385.56s, grad_norm=0.217]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Steps:   0%|          | 6/10000 [34:23<898:02:57, 323.49s/it, loss=1.1123, step_time=203.43s, grad_norm=0.928]Steps:   0%|          | 7/10000 [34:23<789:09:21, 284.30s/it, loss=1.1123, step_time=203.43s, grad_norm=0.928]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+4235076      1 888888 8      8 0.24856278300285340.24856278300285340.24856278300285340.24856278300285340.2485627830028534 0.2485627830028534 0.2485627830028534     0.2485627830028534avg_loss avg_lossavg_lossavg_lossavg_lossavg_loss 
+avg_loss
+
+
+
+
+avg_loss
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera tilts down and turns left (↓←).Actual distance moved:18.97634360036531 at 100 meters per second.Angular change rate (turn speed):0.26418625664821277.View rotation speed:0.2956953705385817.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and right (W+D).Camera tilts down and turns left (↓←).Actual distance moved:10.457284862752896 at 100 meters per second.Angular change rate (turn speed):1.0915348259821267.View rotation speed:0.9312737139200108.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person stands still (·).Camera remains still (·).Actual distance moved:0 at 100 meters per second.Angular change rate (turn speed):0.View rotation speed:0.',)
+
+8 step---------------------------------------------------------------8
+ step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+5340726       88188888        0.208532333374023440.2085323333740234480.208532333374023440.208532333374023440.208532333374023440.20853233337402344 0.20853233337402344      avg_loss avg_lossavg_loss0.20853233337402344avg_lossavg_lossavg_loss
+avg_loss
+
+ 
+
+
+
+avg_loss
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+5234076       88188888        0.298427462577819880.29842746257781980.29842746257781980.29842746257781980.29842746257781980.2984274625778198 0.2984274625778198      avg_loss avg_loss0.2984274625778198avg_lossavg_lossavg_lossavg_loss
+avg_loss
+ 
+
+
+
+
+avg_loss
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+2346057     1  88888 88     8  0.241217181086540220.241217181086540220.241217181086540220.24121718108654022 0.241217181086540220.24121718108654022 0.24121718108654022    0.24121718108654022 avg_loss avg_lossavg_lossavg_lossavg_loss avg_loss
+avg_loss
+
+
+
+avg_loss
+
+
+__getitem__[Error] list index out of range  reroll: 1924
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.8170136949929607 at 100 meters per second.Angular change rate (turn speed):1.5117939430696683.View rotation speed:0.16261593637201413.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.8145483764423538 at 100 meters per second.Angular change rate (turn speed):0.4336455006314011.View rotation speed:0.2815025146363655.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:4.385544305104416 at 100 meters per second.Angular change rate (turn speed):2.110383855432491.View rotation speed:0.5237629164910448.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and right (W+D).Camera tilts up and turns right (↑→).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:3.7359237776144187 at 100 meters per second.Angular change rate (turn speed):1.2799984544635914.View rotation speed:0.17407275761637944.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera turns right (→).Actual distance moved:10.682255818401101 at 100 meters per second.Angular change rate (turn speed):1.046031081106492.View rotation speed:0.2488516882785309.',)
+
+
+
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+8 step---------------------------------------------------------------
+88  step---------------------------------------------------------------step---------------------------------------------------------------
+
+8 step---------------------------------------------------------------
+520346      1888888       80.232277080416679380.232277080416679380.232277080416679380.232277080416679380.232277080416679380.23227708041667938       avg_loss0.23227708041667938avg_lossavg_lossavg_lossavg_lossavg_loss
+ 
+
+
+
+
+avg_loss
+7 8 0.23227708041667938 avg_loss
+Steps:   0%|          | 7/10000 [41:44<789:09:21, 284.30s/it, loss=1.2290, step_time=441.03s, grad_norm=0.28] Steps:   0%|          | 8/10000 [41:44<927:55:01, 334.32s/it, loss=1.2290, step_time=441.03s, grad_norm=0.28]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Steps:   0%|          | 8/10000 [45:27<927:55:01, 334.32s/it, loss=1.1251, step_time=222.83s, grad_norm=1.17]Steps:   0%|          | 9/10000 [45:27<831:15:02, 299.52s/it, loss=1.1251, step_time=222.83s, grad_norm=1.17]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+1010  step---------------------------------------------------------------step---------------------------------------------------------------
+
+10 step---------------------------------------------------------------
+6305274    1   8888 888    80.2868976294994354   0.28689762949943540.28689762949943540.2868976294994354  0.28689762949943540.2868976294994354 0.2868976294994354  avg_loss0.2868976294994354  avg_loss avg_lossavg_loss
+ avg_lossavg_loss
+avg_loss
+
+avg_loss
+
+
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+0327546   1    888 8888   8    0.25703799724578860.2570379972457886 0.25703799724578860.25703799724578860.25703799724578860.25703799724578860.2570379972457886   0.2570379972457886    avg_lossavg_lossavg_loss avg_lossavg_lossavg_lossavg_loss
+
+
+avg_loss
+
+
+
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person stands still (·).Camera remains still (·).Actual distance moved:0 at 100 meters per second.Angular change rate (turn speed):0.View rotation speed:0.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:3.3225912087751213 at 100 meters per second.Angular change rate (turn speed):0.8576003335426262.View rotation speed:0.5993994603104403.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:3.006883666401444 at 100 meters per second.Angular change rate (turn speed):1.3067211547583064.View rotation speed:0.31267369105360826.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:10.684830547880084 at 100 meters per second.Angular change rate (turn speed):1.7257461988516305.View rotation speed:0.4724021858073557.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+5463072    1   8888 888    8   0.258913457393646240.258913457393646240.25891345739364624 0.258913457393646240.258913457393646240.25891345739364624 0.25891345739364624   0.25891345739364624  avg_loss avg_lossavg_lossavg_loss avg_lossavg_loss
+avg_loss
+
+
+avg_loss
+
+
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+1536247       88888808        0.23243419826030730.23243419826030730.23243419826030730.23243419826030730.23243419826030730.23243419826030738 0.2324341982603073      avg_loss avg_lossavg_lossavg_lossavg_lossavg_loss
+0.2324341982603073avg_loss
+
+
+
+
+ 
+avg_loss
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+10 step---------------------------------------------------------------
+2035647     1  88888 88     8  0.24940636754035950.24940636754035950.24940636754035950.24940636754035950.2494063675403595 0.2494063675403595 0.2494063675403595     0.2494063675403595avg_loss avg_lossavg_lossavg_lossavg_lossavg_loss 
+avg_loss
+
+
+
+
+avg_loss
+
+Steps:   0%|          | 9/10000 [53:30<831:15:02, 299.52s/it, loss=1.2847, step_time=482.75s, grad_norm=0.41]Steps:   0%|          | 10/10000 [53:30<988:28:54, 356.21s/it, loss=1.2847, step_time=482.75s, grad_norm=0.41]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Steps:   0%|          | 10/10000 [57:27<988:28:54, 356.21s/it, loss=1.0946, step_time=236.67s, grad_norm=1.15]Steps:   0%|          | 11/10000 [57:27<887:02:33, 319.69s/it, loss=1.0946, step_time=236.67s, grad_norm=1.15]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+3475620   1    888 8888   8    0.209200605750083920.20920060575008392 0.209200605750083920.209200605750083920.209200605750083920.20920060575008392 0.20920060575008392  0.20920060575008392   avg_loss avg_lossavg_loss avg_lossavg_lossavg_loss
+avg_loss
+
+avg_loss
+
+
+
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.9203259105983785 at 100 meters per second.Angular change rate (turn speed):0.29846050065306945.View rotation speed:0.0.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:3.563514591586741 at 100 meters per second.Angular change rate (turn speed):1.257396970570837.View rotation speed:0.8752891384117003.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and left (W+A).Camera turns right (→).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:11.234889320823257 at 100 meters per second.Angular change rate (turn speed):0.11882261717999788.View rotation speed:0.14927584043032083.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.3533596787659077 at 100 meters per second.Angular change rate (turn speed):3.94414232568125.View rotation speed:0.12311403172387674.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.281835234863018 at 100 meters per second.Angular change rate (turn speed):0.20921102299460578.View rotation speed:0.1609654989904896.',)
+
+
+
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+2645307      1 888888 8     0.20878988504409790.2087898850440979 0.20878988504409790.2087898850440979  0.20878988504409798  0.2087898850440979 avg_loss0.2087898850440979  avg_lossavg_loss avg_loss
+ avg_loss
+0.2087898850440979
+avg_loss
+avg_loss
+ 
+
+avg_loss
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.8883172341016135 at 100 meters per second.Angular change rate (turn speed):0.9236595465907332.View rotation speed:1.1527297397060163.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera turns right (→).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:3.3782881336753348 at 100 meters per second.Angular change rate (turn speed):0.3802100750303461.View rotation speed:0.05513095998674907.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.392649619571221 at 100 meters per second.Angular change rate (turn speed):0.5231511119412412.View rotation speed:0.31993405545613873.',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:12.901231204152008 at 100 meters per second.Angular change rate (turn speed):0.4878077971492982.View rotation speed:0.5175579461760755.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:4.18140530503489 at 100 meters per second.Angular change rate (turn speed):0.899080341978197.View rotation speed:0.2994071765233805.',)
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+2543670    1  8  88 0.204431369900703438  80.20443136990070343 8avg_loss0.20443136990070343   80.20443136990070343 
+ 80.20443136990070343avg_loss  0.204431369900703430.20443136990070343avg_loss  
+avg_loss  
+avg_loss0.20443136990070343
+avg_lossavg_loss
+ 
+
+avg_loss
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.8064754807333037 at 100 meters per second.Angular change rate (turn speed):0.40739932405568186.View rotation speed:0.30903208344966654.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera turns right (→).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and left (W+A).Camera turns right (→).Actual distance moved:15.590198140448152 at 100 meters per second.Angular change rate (turn speed):0.9151857458533945.View rotation speed:0.8012435754317613.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:4.093408672076739 at 100 meters per second.Angular change rate (turn speed):0.7292531350313857.View rotation speed:0.32098440816634566.',)
+
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.4644394333322426 at 100 meters per second.Angular change rate (turn speed):0.7662690603021854.View rotation speed:0.15804123857457078.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.117757361080579 at 100 meters per second.Angular change rate (turn speed):0.963229885065301.View rotation speed:0.08766574337123728.',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.4903784680360739 at 100 meters per second.Angular change rate (turn speed):0.7007412102059809.View rotation speed:0.038417135676283166.',)
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+3564702    1   8888 888    8   0.277803868055343630.277803868055343630.277803868055343630.27780386805534363 0.277803868055343630.27780386805534363 0.27780386805534363    0.27780386805534363 avg_loss avg_lossavg_lossavg_lossavg_loss avg_loss
+avg_loss
+
+
+
+avg_loss
+
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+12 step---------------------------------------------------------------
+4302576     1  88888 88     8  0.246170714497566220.246170714497566220.246170714497566220.24617071449756622 0.246170714497566220.246170714497566220.24617071449756622     0.24617071449756622  avg_lossavg_lossavg_lossavg_lossavg_loss avg_lossavg_loss
+
+
+
+
+avg_loss
+
+
+Steps:   0%|          | 11/10000 [1:03:02<887:02:33, 319.69s/it, loss=1.1464, step_time=334.33s, grad_norm=0.339]Steps:   0%|          | 12/10000 [1:03:02<899:38:56, 324.26s/it, loss=1.1464, step_time=334.33s, grad_norm=0.339]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Steps:   0%|          | 12/10000 [1:07:04<899:38:56, 324.26s/it, loss=1.1281, step_time=242.60s, grad_norm=1.08] Steps:   0%|          | 13/10000 [1:07:04<831:04:03, 299.57s/it, loss=1.1281, step_time=242.60s, grad_norm=1.08]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+0243567      1 888888 8      8 0.251473903656005860.251473903656005860.251473903656005860.251473903656005860.251473903656005860.25147390365600586  0.25147390365600586     avg_loss0.25147390365600586 avg_lossavg_lossavg_lossavg_lossavg_loss
+ avg_loss
+
+
+
+
+avg_loss
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+2735046   1    888 8888   8    0.213474512100219730.213474512100219730.21347451210021973 0.213474512100219730.213474512100219730.21347451210021973 0.21347451210021973   0.21347451210021973  avg_loss avg_lossavg_lossavg_loss avg_lossavg_loss
+avg_loss
+
+
+avg_loss
+
+
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.9773714291161246 at 100 meters per second.Angular change rate (turn speed):0.764269743424073.View rotation speed:0.08471954627078127.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:1.6865530728057 at 100 meters per second.Angular change rate (turn speed):1.8275216428589223.View rotation speed:0.4934794703266951.',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:2.990784540011656 at 100 meters per second.Angular change rate (turn speed):0.8900636854159426.View rotation speed:0.1764567292554576.',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and left (W+A).Camera turns right (→).',)w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).',)
+w/o caption: ('This video depicts a city walk scene with a first-person view (FPV).Person moves forward and right (W+D).Camera turns left (←).Actual distance moved:16.402526360587625 at 100 meters per second.Angular change rate (turn speed):1.49246331746275.View rotation speed:0.8095366429027332.',)
+
+
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+456320   7  1 888 88 8   8  8 0.222028166055679320.222028166055679320.22202816605567932 0.22202816605567932 0.22202816605567932 0.22202816605567932   0.22202816605567932 0.22202816605567932avg_loss avg_lossavg_lossavg_loss avg_loss 
+avg_loss
+
+
+avg_loss
+avg_loss
+
+
+__getitem__[Error] list index out of range  reroll: 1877
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+350427    6 1 8888 8 8    8 8 0.232892915606498720.232892915606498720.23289291560649872 0.23289291560649872 0.23289291560649872 0.23289291560649872   0.23289291560649872 0.23289291560649872avg_loss avg_lossavg_lossavg_loss avg_loss 
+avg_loss
+
+
+avg_loss
+avg_loss
+
+
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+14 step---------------------------------------------------------------
+0652347   1    888 8888   8    0.20767621695995330.20767621695995330.2076762169599533 0.20767621695995330.20767621695995330.2076762169599533 0.2076762169599533   0.2076762169599533  avg_loss avg_lossavg_lossavg_loss avg_lossavg_loss
+avg_loss
+
+
+avg_loss
+
+
+
+Steps:   0%|          | 13/10000 [1:13:54<831:04:03, 299.57s/it, loss=1.1275, step_time=408.76s, grad_norm=0.263]Steps:   0%|          | 14/10000 [1:13:54<922:46:23, 332.66s/it, loss=1.1275, step_time=408.76s, grad_norm=0.263]Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:None for open-end generation.
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/root/YUME/train_5b.py", line 1806, in <module>
+[rank6]:     main(args)
+[rank6]:   File "/root/YUME/train_5b.py", line 1397, in main
+[rank6]:     loss, grad_norm, pred_norm, step1, step2 = distill_one_step_t2i(
+[rank6]:   File "/root/YUME/train_5b.py", line 558, in distill_one_step_t2i
+[rank6]:     noise_pred_cond = transformer(\
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank6]:     return self._call_impl(*args, **kwargs)
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank6]:     return forward_call(*args, **kwargs)
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py", line 864, in forward
+[rank6]:     output = self._fsdp_wrapped_module(*args, **kwargs)
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank6]:     return self._call_impl(*args, **kwargs)
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank6]:     return forward_call(*args, **kwargs)
+[rank6]:   File "/root/YUME/wan23/modules/model.py", line 799, in forward
+[rank6]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank6]:   File "/root/YUME/wan23/modules/model.py", line 799, in <listcomp>
+[rank6]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank6]:     return self._call_impl(*args, **kwargs)
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank6]:     return forward_call(*args, **kwargs)
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 725, in forward
+[rank6]:     return self._conv_forward(input, self.weight, self.bias)
+[rank6]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 720, in _conv_forward
+[rank6]:     return F.conv3d(
+[rank6]: RuntimeError: Given groups=1, weight of size [3072, 48, 1, 2, 2], expected input[1, 1, 32, 44, 80] to have 48 channels, but got 1 channels instead
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/root/YUME/train_5b.py", line 1806, in <module>
+[rank3]:     main(args)
+[rank3]:   File "/root/YUME/train_5b.py", line 1397, in main
+[rank3]:     loss, grad_norm, pred_norm, step1, step2 = distill_one_step_t2i(
+[rank3]:   File "/root/YUME/train_5b.py", line 558, in distill_one_step_t2i
+[rank3]:     noise_pred_cond = transformer(\
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py", line 864, in forward
+[rank3]:     output = self._fsdp_wrapped_module(*args, **kwargs)
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:   File "/root/YUME/wan23/modules/model.py", line 799, in forward
+[rank3]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank3]:   File "/root/YUME/wan23/modules/model.py", line 799, in <listcomp>
+[rank3]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank3]:     return self._call_impl(*args, **kwargs)
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank3]:     return forward_call(*args, **kwargs)
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 725, in forward
+[rank3]:     return self._conv_forward(input, self.weight, self.bias)
+[rank3]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 720, in _conv_forward
+[rank3]:     return F.conv3d(
+[rank3]: RuntimeError: Given groups=1, weight of size [3072, 48, 1, 2, 2], expected input[1, 1, 32, 44, 80] to have 48 channels, but got 1 channels instead
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/root/YUME/train_5b.py", line 1806, in <module>
+[rank1]:     main(args)
+[rank1]:   File "/root/YUME/train_5b.py", line 1397, in main
+[rank1]:     loss, grad_norm, pred_norm, step1, step2 = distill_one_step_t2i(
+[rank1]:   File "/root/YUME/train_5b.py", line 558, in distill_one_step_t2i
+[rank1]:     noise_pred_cond = transformer(\
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py", line 864, in forward
+[rank1]:     output = self._fsdp_wrapped_module(*args, **kwargs)
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/root/YUME/wan23/modules/model.py", line 799, in forward
+[rank1]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank1]:   File "/root/YUME/wan23/modules/model.py", line 799, in <listcomp>
+[rank1]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 725, in forward
+[rank1]:     return self._conv_forward(input, self.weight, self.bias)
+[rank1]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 720, in _conv_forward
+[rank1]:     return F.conv3d(
+[rank1]: RuntimeError: Given groups=1, weight of size [3072, 48, 1, 2, 2], expected input[1, 1, 32, 44, 80] to have 48 channels, but got 1 channels instead
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/root/YUME/train_5b.py", line 1806, in <module>
+[rank5]:     main(args)
+[rank5]:   File "/root/YUME/train_5b.py", line 1397, in main
+[rank5]:     loss, grad_norm, pred_norm, step1, step2 = distill_one_step_t2i(
+[rank5]:   File "/root/YUME/train_5b.py", line 558, in distill_one_step_t2i
+[rank5]:     noise_pred_cond = transformer(\
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py", line 864, in forward
+[rank5]:     output = self._fsdp_wrapped_module(*args, **kwargs)
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/root/YUME/wan23/modules/model.py", line 799, in forward
+[rank5]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank5]:   File "/root/YUME/wan23/modules/model.py", line 799, in <listcomp>
+[rank5]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 725, in forward
+[rank5]:     return self._conv_forward(input, self.weight, self.bias)
+[rank5]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 720, in _conv_forward
+[rank5]:     return F.conv3d(
+[rank5]: RuntimeError: Given groups=1, weight of size [3072, 48, 1, 2, 2], expected input[1, 1, 32, 44, 80] to have 48 channels, but got 1 channels instead
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/root/YUME/train_5b.py", line 1806, in <module>
+[rank2]:     main(args)
+[rank2]:   File "/root/YUME/train_5b.py", line 1397, in main
+[rank2]:     loss, grad_norm, pred_norm, step1, step2 = distill_one_step_t2i(
+[rank2]:   File "/root/YUME/train_5b.py", line 558, in distill_one_step_t2i
+[rank2]:     noise_pred_cond = transformer(\
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py", line 864, in forward
+[rank2]:     output = self._fsdp_wrapped_module(*args, **kwargs)
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:   File "/root/YUME/wan23/modules/model.py", line 799, in forward
+[rank2]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank2]:   File "/root/YUME/wan23/modules/model.py", line 799, in <listcomp>
+[rank2]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank2]:     return self._call_impl(*args, **kwargs)
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank2]:     return forward_call(*args, **kwargs)
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 725, in forward
+[rank2]:     return self._conv_forward(input, self.weight, self.bias)
+[rank2]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 720, in _conv_forward
+[rank2]:     return F.conv3d(
+[rank2]: RuntimeError: Given groups=1, weight of size [3072, 48, 1, 2, 2], expected input[1, 1, 32, 44, 80] to have 48 channels, but got 1 channels instead
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/root/YUME/train_5b.py", line 1806, in <module>
+[rank0]:     main(args)
+[rank0]:   File "/root/YUME/train_5b.py", line 1397, in main
+[rank0]:     loss, grad_norm, pred_norm, step1, step2 = distill_one_step_t2i(
+[rank0]:   File "/root/YUME/train_5b.py", line 558, in distill_one_step_t2i
+[rank0]:     noise_pred_cond = transformer(\
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py", line 864, in forward
+[rank0]:     output = self._fsdp_wrapped_module(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/root/YUME/wan23/modules/model.py", line 799, in forward
+[rank0]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank0]:   File "/root/YUME/wan23/modules/model.py", line 799, in <listcomp>
+[rank0]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 725, in forward
+[rank0]:     return self._conv_forward(input, self.weight, self.bias)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 720, in _conv_forward
+[rank0]:     return F.conv3d(
+[rank0]: RuntimeError: Given groups=1, weight of size [3072, 48, 1, 2, 2], expected input[1, 1, 32, 44, 80] to have 48 channels, but got 1 channels instead
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/root/YUME/train_5b.py", line 1806, in <module>
+[rank4]:     main(args)
+[rank4]:   File "/root/YUME/train_5b.py", line 1397, in main
+[rank4]:     loss, grad_norm, pred_norm, step1, step2 = distill_one_step_t2i(
+[rank4]:   File "/root/YUME/train_5b.py", line 558, in distill_one_step_t2i
+[rank4]:     noise_pred_cond = transformer(\
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank4]:     return self._call_impl(*args, **kwargs)
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank4]:     return forward_call(*args, **kwargs)
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py", line 864, in forward
+[rank4]:     output = self._fsdp_wrapped_module(*args, **kwargs)
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank4]:     return self._call_impl(*args, **kwargs)
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank4]:     return forward_call(*args, **kwargs)
+[rank4]:   File "/root/YUME/wan23/modules/model.py", line 799, in forward
+[rank4]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank4]:   File "/root/YUME/wan23/modules/model.py", line 799, in <listcomp>
+[rank4]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank4]:     return self._call_impl(*args, **kwargs)
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank4]:     return forward_call(*args, **kwargs)
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 725, in forward
+[rank4]:     return self._conv_forward(input, self.weight, self.bias)
+[rank4]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 720, in _conv_forward
+[rank4]:     return F.conv3d(
+[rank4]: RuntimeError: Given groups=1, weight of size [3072, 48, 1, 2, 2], expected input[1, 1, 32, 44, 80] to have 48 channels, but got 1 channels instead
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/root/YUME/train_5b.py", line 1806, in <module>
+[rank7]:     main(args)
+[rank7]:   File "/root/YUME/train_5b.py", line 1397, in main
+[rank7]:     loss, grad_norm, pred_norm, step1, step2 = distill_one_step_t2i(
+[rank7]:   File "/root/YUME/train_5b.py", line 558, in distill_one_step_t2i
+[rank7]:     noise_pred_cond = transformer(\
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank7]:     return self._call_impl(*args, **kwargs)
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank7]:     return forward_call(*args, **kwargs)
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/fsdp/fully_sharded_data_parallel.py", line 864, in forward
+[rank7]:     output = self._fsdp_wrapped_module(*args, **kwargs)
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank7]:     return self._call_impl(*args, **kwargs)
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank7]:     return forward_call(*args, **kwargs)
+[rank7]:   File "/root/YUME/wan23/modules/model.py", line 799, in forward
+[rank7]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank7]:   File "/root/YUME/wan23/modules/model.py", line 799, in <listcomp>
+[rank7]:     x = [self.patch_embedding(u.unsqueeze(0)) for u in x]
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank7]:     return self._call_impl(*args, **kwargs)
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank7]:     return forward_call(*args, **kwargs)
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 725, in forward
+[rank7]:     return self._conv_forward(input, self.weight, self.bias)
+[rank7]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 720, in _conv_forward
+[rank7]:     return F.conv3d(
+[rank7]: RuntimeError: Given groups=1, weight of size [3072, 48, 1, 2, 2], expected input[1, 1, 32, 44, 80] to have 48 channels, but got 1 channels instead
+Steps:   0%|          | 14/10000 [1:18:06<928:28:00, 334.72s/it, loss=1.1275, step_time=408.76s, grad_norm=0.263]
+W0308 22:54:31.022000 3310 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3533 closing signal SIGTERM
+W0308 22:54:31.025000 3310 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3534 closing signal SIGTERM
+W0308 22:54:31.025000 3310 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3536 closing signal SIGTERM
+W0308 22:54:31.026000 3310 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3537 closing signal SIGTERM
+W0308 22:54:31.026000 3310 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3538 closing signal SIGTERM
+W0308 22:54:31.026000 3310 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3539 closing signal SIGTERM
+W0308 22:54:31.026000 3310 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 3540 closing signal SIGTERM
+E0308 22:54:32.459000 3310 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 2 (pid: 3535) of binary: /root/miniconda3/envs/yume/bin/python3.10
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/yume/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/run.py", line 919, in main
+    run(args)
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_5b.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-03-08_22:54:31
+  host      : huangyu2-0.huangyu2.podvm.svc.cluster.local
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 3535)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

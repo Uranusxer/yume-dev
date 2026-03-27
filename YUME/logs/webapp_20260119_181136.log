@@ -1,0 +1,46 @@
+2026-01-19 18:11:36 [INFO] webapp - ==== Runtime Env ====
+2026-01-19 18:11:36 [INFO] webapp - Python: 3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]
+2026-01-19 18:11:36 [INFO] webapp - OS: Linux #161-Ubuntu SMP Fri Feb 3 14:49:04 UTC 2023
+2026-01-19 18:11:36 [INFO] webapp - torch: 2.5.0+cu121 (cuda=True) | transformers: 4.46.1 | diffusers: 0.32.0
+2026-01-19 18:11:36 [INFO] webapp - Device: NVIDIA A100-SXM4-80GB
+2026-01-19 18:11:36 [INFO] webapp - Log file: /root/YUME/logs/webapp_20260119_181136.log
+2026-01-19 18:11:36 [INFO] webapp - [LAUNCH] 即将启动：http://127.0.0.1:7666
+2026-01-19 18:11:36 [INFO] webapp - [LAUNCH] Log file: /root/YUME/logs/webapp_20260119_181136.log
+2026-01-19 18:11:47 [INFO] webapp - [load_wan] start (BF16, DEVICE_ID=0)
+2026-01-19 18:11:47 [INFO] webapp - [device] checking CUDA…
+2026-01-19 18:11:47 [INFO] webapp - [device] using cuda:0 - NVIDIA A100-SXM4-80GB
+2026-01-19 18:14:55 [INFO] webapp - [load_wan] OK in 187.93s
+2026-01-19 18:14:55 [INFO] webapp - [load_caption_model] start (BF16)
+2026-01-19 18:14:56 [INFO] webapp - [load_caption_model] OK in 1.60s
+2026-01-19 18:16:39 [INFO] webapp - [Generation Params] steps=50, sample_num=1, frame_zero=32, shift=5.0, mode=I2V
+2026-01-19 18:17:07 [INFO] webapp - [Segment 1/1] Starting denoising with 50 steps
+2026-01-19 18:17:07 [INFO] webapp -   Denoising step 1/50
+2026-01-19 18:17:15 [INFO] webapp -   Denoising step 11/50
+2026-01-19 18:17:23 [INFO] webapp -   Denoising step 21/50
+2026-01-19 18:17:31 [INFO] webapp -   Denoising step 31/50
+2026-01-19 18:17:40 [INFO] webapp -   Denoising step 41/50
+2026-01-19 18:17:47 [INFO] webapp -   Denoising step 50/50
+2026-01-19 18:17:48 [INFO] webapp - [Segment 1/1] Denoising completed in 40.71s (50 steps)
+2026-01-19 18:18:17 [INFO] webapp - [Segment 1/1] VAE decode completed in 29.62s
+2026-01-19 18:18:55 [INFO] webapp - [Generation Params] steps=50, sample_num=1, frame_zero=32, shift=5.0, mode=I2V
+2026-01-19 18:19:16 [INFO] webapp - [Segment 1/1] Starting denoising with 50 steps
+2026-01-19 18:19:16 [INFO] webapp -   Denoising step 1/50
+2026-01-19 18:19:27 [INFO] webapp -   Denoising step 11/50
+2026-01-19 18:19:37 [INFO] webapp -   Denoising step 21/50
+2026-01-19 18:19:48 [INFO] webapp -   Denoising step 31/50
+2026-01-19 18:19:59 [INFO] webapp -   Denoising step 41/50
+2026-01-19 18:20:09 [INFO] webapp -   Denoising step 50/50
+2026-01-19 18:20:10 [INFO] webapp - [Segment 1/1] Denoising completed in 53.75s (50 steps)
+2026-01-19 18:20:40 [INFO] webapp - [Segment 1/1] VAE decode completed in 29.71s
+2026-01-19 18:21:05 [INFO] webapp - [Generation Params] steps=4, sample_num=1, frame_zero=32, shift=5.0, mode=I2V
+2026-01-19 18:21:20 [INFO] webapp - [Segment 1/1] Starting denoising with 4 steps
+2026-01-19 18:21:20 [INFO] webapp -   Denoising step 1/4
+2026-01-19 18:21:23 [INFO] webapp -   Denoising step 4/4
+2026-01-19 18:21:24 [INFO] webapp - [Segment 1/1] Denoising completed in 4.24s (4 steps)
+2026-01-19 18:21:53 [INFO] webapp - [Segment 1/1] VAE decode completed in 28.79s
+2026-01-19 18:22:23 [INFO] webapp - [Generation Params] steps=4, sample_num=1, frame_zero=32, shift=5.0, mode=I2V
+2026-01-19 18:22:35 [INFO] webapp - [Segment 1/1] Starting denoising with 4 steps
+2026-01-19 18:22:35 [INFO] webapp -   Denoising step 1/4
+2026-01-19 18:22:38 [INFO] webapp -   Denoising step 4/4
+2026-01-19 18:22:39 [INFO] webapp - [Segment 1/1] Denoising completed in 4.34s (4 steps)
+2026-01-19 18:23:09 [INFO] webapp - [Segment 1/1] VAE decode completed in 29.56s

@@ -1,0 +1,14 @@
+2026-01-12 10:28:21 [INFO] webapp - ==== Runtime Env ====
+2026-01-12 10:28:21 [INFO] webapp - Python: 3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]
+2026-01-12 10:28:21 [INFO] webapp - OS: Linux #161-Ubuntu SMP Fri Feb 3 14:49:04 UTC 2023
+2026-01-12 10:28:21 [INFO] webapp - torch: 2.5.0+cu121 (cuda=True) | transformers: 4.46.1 | diffusers: 0.32.0
+2026-01-12 10:28:21 [INFO] webapp - Device: NVIDIA A100-SXM4-80GB
+2026-01-12 10:28:21 [INFO] webapp - Log file: /root/YUME/logs/webapp_20260112_102821.log
+2026-01-12 10:28:21 [INFO] webapp - [LAUNCH] 即将启动：http://127.0.0.1:7666
+2026-01-12 10:28:21 [INFO] webapp - [LAUNCH] Log file: /root/YUME/logs/webapp_20260112_102821.log
+2026-01-12 10:28:37 [INFO] webapp - [load_wan] start (BF16, DEVICE_ID=0)
+2026-01-12 10:28:37 [INFO] webapp - [device] checking CUDA…
+2026-01-12 10:28:37 [INFO] webapp - [device] using cuda:0 - NVIDIA A100-SXM4-80GB
+2026-01-12 10:31:42 [INFO] webapp - [load_wan] OK in 185.68s
+2026-01-12 10:31:42 [INFO] webapp - [load_caption_model] start (BF16)
+2026-01-12 10:31:47 [INFO] webapp - [load_caption_model] OK in 4.48s

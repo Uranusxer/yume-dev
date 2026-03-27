@@ -1,0 +1,73 @@
+(yume) root@huangyu0-0:~/YUME#   bash scripts/finetune/train_5b.sh                                                                                                                                
+/root/YUME/wan23/modules/model.py:38: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:28: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/fastvideo/models/hunyuan/modules/model.py:39: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/root/YUME/wan23/modules/t5.py:496: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(checkpoint_path, map_location='cpu'))
+/root/YUME/wan23/modules/vae2_2.py:904: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  torch.load(pretrained_path, map_location=device), assign=True)
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/root/YUME/train_5b.py", line 1724, in <module>
+[rank0]:     main(args)
+[rank0]:   File "/root/YUME/train_5b.py", line 986, in main
+[rank0]:     wan_i2v = wan23.Yume(
+[rank0]:   File "/root/YUME/wan23/textimage2video.py", line 156, in __init__
+[rank0]:     self.model = WanModel.from_pretrained(checkpoint_dir)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+[rank0]:     return fn(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/diffusers/models/modeling_utils.py", line 932, in from_pretrained
+[rank0]:     accelerate.load_checkpoint_and_dispatch(
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/accelerate/big_modeling.py", line 625, in load_checkpoint_and_dispatch
+[rank0]:     return dispatch_model(
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/accelerate/big_modeling.py", line 494, in dispatch_model
+[rank0]:     model.to(device)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/diffusers/models/modeling_utils.py", line 1077, in to
+[rank0]:     return super().to(*args, **kwargs)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1340, in to
+[rank0]:     return self._apply(convert)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 900, in _apply
+[rank0]:     module._apply(fn)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 927, in _apply
+[rank0]:     param_applied = fn(param)
+[rank0]:   File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1333, in convert
+[rank0]:     raise NotImplementedError(
+[rank0]: NotImplementedError: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+[rank0]:[W120 13:29:37.248313446 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+E0120 13:29:38.486000 53421 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 0 (pid: 53500) of binary: /root/miniconda3/envs/yume/bin/python3.10
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/yume/bin/torchrun", line 7, in <module>
+    sys.exit(main())
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/run.py", line 919, in main
+    run(args)
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/root/miniconda3/envs/yume/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_5b.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-01-20_13:29:38
+  host      : huangyu0-0.huangyu0.podvm.svc.cluster.local
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 53500)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+(yume) root@huangyu0-0:~/YUME# 

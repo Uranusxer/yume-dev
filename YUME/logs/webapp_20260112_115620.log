@@ -1,0 +1,8 @@
+2026-01-12 11:56:20 [INFO] webapp - ==== Runtime Env ====
+2026-01-12 11:56:20 [INFO] webapp - Python: 3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]
+2026-01-12 11:56:20 [INFO] webapp - OS: Linux #161-Ubuntu SMP Fri Feb 3 14:49:04 UTC 2023
+2026-01-12 11:56:20 [INFO] webapp - torch: 2.5.0+cu121 (cuda=True) | transformers: 4.46.1 | diffusers: 0.32.0
+2026-01-12 11:56:20 [INFO] webapp - Device: NVIDIA A100-SXM4-80GB
+2026-01-12 11:56:20 [INFO] webapp - Log file: /root/YUME/logs/webapp_20260112_115620.log
+2026-01-12 11:56:20 [ERROR] webapp - [PORT] 端口已被占用：127.0.0.1:7666
+2026-01-12 11:56:20 [ERROR] webapp -        解决：关闭占用端口的程序，或设置环境变量 WEB_PORT 改端口

@@ -1,0 +1,1 @@
+This video depicts a city walk scene with a first-person view (FPV).Person moves forward (W).Camera remains still (·).Actual distance moved:3.0039156945971426 at 100 meters per second.Angular change rate (turn speed):1.2767607580141578.View rotation speed:0.21900638734411654.
